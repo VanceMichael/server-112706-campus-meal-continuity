@@ -1,0 +1,220 @@
+{
+  "sets": {
+    "校务与学生偏好": [
+      {
+        "id": "S-16",
+        "facts": {
+          "grant": "campus-basic",
+          "date": "2027-03-05",
+          "diet": [
+            "no-milk"
+          ],
+          "substitution": "automatic",
+          "zones": [
+            "north",
+            "central"
+          ]
+        }
+      },
+      {
+        "id": "S-27",
+        "facts": {
+          "grant": "campus-emergency",
+          "date": "2027-03-05",
+          "diet": [
+            "no-peanut"
+          ],
+          "substitution": "ask",
+          "zones": [
+            "north",
+            "central"
+          ]
+        }
+      },
+      {
+        "id": "S-40",
+        "facts": {
+          "grant": "campus-basic",
+          "date": "2027-03-05",
+          "diet": [],
+          "substitution": "ask",
+          "zones": [
+            "south"
+          ]
+        }
+      }
+    ],
+    "餐点": [
+      {
+        "id": "C1",
+        "facts": {
+          "zone": "north",
+          "menu": "rice-A",
+          "window": [
+            "11:20",
+            "12:30"
+          ],
+          "tags": [
+            "no-milk",
+            "no-peanut"
+          ],
+          "remaining": 2
+        }
+      },
+      {
+        "id": "C2",
+        "facts": {
+          "zone": "central",
+          "menu": "noodle-C",
+          "window": [
+            "11:30",
+            "12:30"
+          ],
+          "tags": [
+            "no-peanut"
+          ],
+          "remaining": 4
+        }
+      },
+      {
+        "id": "C3",
+        "facts": {
+          "zone": "central",
+          "menu": "rice-B",
+          "window": [
+            "11:35",
+            "12:15"
+          ],
+          "tags": [
+            "no-milk",
+            "no-peanut"
+          ],
+          "remaining": 1
+        }
+      },
+      {
+        "id": "C4",
+        "facts": {
+          "zone": "south",
+          "menu": "rice-D",
+          "window": [
+            "11:05",
+            "11:55"
+          ],
+          "tags": [],
+          "remaining": 2
+        }
+      }
+    ],
+    "备餐与交付台记录": [
+      {
+        "id": "O1",
+        "facts": {
+          "student": "S-16",
+          "station": "C1",
+          "terminal": "desk-a",
+          "delegation": "D16",
+          "pass": "pin-a",
+          "preparedAt": "11:14",
+          "pickupAt": null
+        }
+      },
+      {
+        "id": "O2",
+        "facts": {
+          "student": "S-27",
+          "station": "C1",
+          "terminal": "desk-b",
+          "delegation": null,
+          "pass": "pin-b",
+          "preparedAt": null,
+          "pickupAt": null
+        }
+      },
+      {
+        "id": "E1",
+        "facts": {
+          "station": "C1",
+          "kind": "closed-partial",
+          "at": "11:23",
+          "unaffectedOrderRefs": [
+            "O1"
+          ]
+        }
+      },
+      {
+        "id": "E2",
+        "facts": {
+          "station": "C1",
+          "kind": "offline-collect",
+          "at": "11:22",
+          "reportedAt": "11:47",
+          "order": "O1",
+          "pass": "pin-a",
+          "delegate": "v-5"
+        }
+      },
+      {
+        "id": "E3",
+        "facts": {
+          "station": "C1",
+          "kind": "return",
+          "at": "11:46",
+          "reportedAt": "11:49",
+          "order": "O1",
+          "pass": "pin-a",
+          "delegate": "v-5"
+        }
+      },
+      {
+        "id": "E4",
+        "facts": {
+          "station": "C1",
+          "kind": "no-longer-pickup",
+          "at": "11:40",
+          "order": "O1"
+        }
+      },
+      {
+        "id": "O3",
+        "facts": {
+          "student": "S-40",
+          "station": "C4",
+          "terminal": "desk-d",
+          "delegation": "D17",
+          "pass": "pin-d",
+          "preparedAt": "11:12",
+          "pickupAt": "11:21"
+        }
+      }
+    ],
+    "志愿交接": [
+      {
+        "id": "D16",
+        "facts": {
+          "student": "S-16",
+          "order": "O1",
+          "delegate": "v-5",
+          "collectionWindow": [
+            "11:20",
+            "11:45"
+          ],
+          "deliveryConfirmedAt": null
+        }
+      },
+      {
+        "id": "D17",
+        "facts": {
+          "student": "S-40",
+          "order": "O3",
+          "delegate": "v-5",
+          "collectionWindow": [
+            "11:10",
+            "11:50"
+          ],
+          "deliveryConfirmedAt": "11:43"
+        }
+      }
+    ]
+  }
+}
